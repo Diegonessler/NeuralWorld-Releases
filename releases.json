@@ -1,0 +1,778 @@
+[
+    {
+        "tag_name":  "v0.1.20",
+        "name":  "Eleftheria 0.1.20",
+        "body":  "Eleftheria 0.1.20 — Personagens novos, classes e armaduras\r\n\r\n- Personagens novos com o Synty Sidekick (no jogador, no avatar online e no menu)\r\n- Criação de personagem em 3 passos: classe, aparência e nome\r\n- 3 classes: Guerreiro, Espadachim e Arqueiro, cada uma com sua armadura inicial\r\n- Aparência: rosto, cabelo, sobrancelhas, orelhas, barba, nariz e altura, com miniaturas\r\n- Cores: tom de pele, cor do cabelo e da barba, e esquemas de cores da roupa\r\n- Armaduras como itens: equipar e tirar pelo menu Personagem; todos veem no corpo\r\n- Conjuntos novos: cavaleiro, raposa e sombrio, além da cabeça de abóbora\r\n- Ícones das armaduras com o desenho da própria peça\r\n- F9 (adiantar o dia) agora só funciona no editor\r\n\r\nBuilds: Windows e Linux (sem Mac a partir desta versão).",
+        "published_at":  "2026-12-13T14:39:50Z",
+        "html_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/tag/v0.1.20",
+        "draft":  false,
+        "prerelease":  false,
+        "assets":  [
+                       {
+                           "name":  "NeuralWorld_0.1.20.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.20/NeuralWorld_0.1.20.zip",
+                           "size":  429940304
+                       },
+                       {
+                           "name":  "NeuralWorld_0.1.20.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.20/NeuralWorld_0.1.20.zip.sha256",
+                           "size":  89
+                       },
+                       {
+                           "name":  "NeuralWorld_Linux_0.1.20.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.20/NeuralWorld_Linux_0.1.20.zip",
+                           "size":  463130390
+                       },
+                       {
+                           "name":  "NeuralWorld_Linux_0.1.20.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.20/NeuralWorld_Linux_0.1.20.zip.sha256",
+                           "size":  95
+                       }
+                   ]
+    },
+    {
+        "tag_name":  "v0.1.19",
+        "name":  "Eleftheria 0.1.19",
+        "body":  "## Eleftheria 0.1.19 — Interagir com o mundo e com os outros\r\n\r\n### Novidades\r\n- **Itens sincronizados:** quem pega um item aparece com ele na mão para todos os jogadores. Dois jogadores não pegam o mesmo item ao mesmo tempo.\r\n- **Pegar itens no PC:** olhe para o item e aperte **E**. **G** solta, **botão direito** arremessa, **R** guarda no inventário e **clique** dá um golpe.\r\n- **Pegar melhor no VR:** o item segue a mão sem tremer, é pego pelo cabo e o controle vibra ao pegar. **B** guarda no inventário.\r\n- **Inventário salvo na conta:** guarde itens e pegue de volta pelo menu. O botão **Item de teste** dá um item aleatório.\r\n- **Chat novo:** página Chat no menu, com canais Todos, Mundo, Local, Grupo, Guilda, Comércio e Sistema, hora em cada mensagem, emojis de texto e lista de comandos. No PC, **Enter** abre o chat; no VR, tem teclado virtual.\r\n- **Teclado virtual do VR:** as letras agora entram ao apertar o gatilho, o que deve resolver as letras que sumiam.\r\n\r\n### Vem aí na 0.1.20\r\n- Personagens novos com o Synty Sidekick e criação de personagem em 3 passos: aparência, classe e confirmar.\r\n- Classes de teste: Guerreiro, Espadachim e Arqueiro.\r\n- Armaduras de cavaleiro como itens equipáveis, visíveis para todos.\r\n- Login e seleção de personagem com visual novo.",
+        "published_at":  "2026-12-10T03:03:26Z",
+        "html_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/tag/v0.1.19",
+        "draft":  false,
+        "prerelease":  false,
+        "assets":  [
+                       {
+                           "name":  "NeuralWorld_0.1.19.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.19/NeuralWorld_0.1.19.zip",
+                           "size":  426031663
+                       },
+                       {
+                           "name":  "NeuralWorld_0.1.19.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.19/NeuralWorld_0.1.19.zip.sha256",
+                           "size":  89
+                       },
+                       {
+                           "name":  "NeuralWorld_Linux_0.1.19.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.19/NeuralWorld_Linux_0.1.19.zip",
+                           "size":  459644064
+                       },
+                       {
+                           "name":  "NeuralWorld_Linux_0.1.19.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.19/NeuralWorld_Linux_0.1.19.zip.sha256",
+                           "size":  95
+                       },
+                       {
+                           "name":  "NeuralWorld_Mac_0.1.19.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.19/NeuralWorld_Mac_0.1.19.zip",
+                           "size":  426247994
+                       },
+                       {
+                           "name":  "NeuralWorld_Mac_0.1.19.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.19/NeuralWorld_Mac_0.1.19.zip.sha256",
+                           "size":  93
+                       }
+                   ]
+    },
+    {
+        "tag_name":  "v0.1.18",
+        "name":  "v0.1.18",
+        "body":  "Eleftheria 0.1.18 — A New Life in a New World Full of Adventures\r\n\r\nO Neural World agora se chama Eleftheria! 🌅\r\n\r\nNovidades\r\n• Novo nome e slogan no jogo, no menu e na janela\r\n• Sala de entrada: o login agora acontece numa plataforma flutuando num céu de entardecer, separada do mundo\r\n• Chat de texto: aperte Enter para conversar\r\n  - Canais: Geral (todos) e Local (quem está perto)\r\n  - /s nome mensagem — sussurro (mensagem privada)\r\n  - /r mensagem — responde o último sussurro\r\n  - Tab troca o canal\r\n• Primeira versão para Mac (Intel), só modo tela\r\n• Painéis de teste escondidos para os jogadores\r\n\r\nCorreções\r\n• Contador de jogadores online do servidor\r\n\r\nAvisos\r\n• Como o nome mudou, o jogo vai pedir seu usuário de novo no login. Seu personagem continua salvo no servidor.\r\n• No VR, o chat por enquanto só mostra as mensagens; enviar pelo VR chega numa próxima versão.\r\n• Para jogar online é preciso estar na rede Tailscale do servidor.\r\n\r\n🔮 Vem aí\r\n\r\n0.1.19 — Chat novo e base do mundo\r\n• Chat redesenhado: abas Todos, Mundo, Guilda, Grupo, Comércio e Sistema, com horário, emojis e botão de enviar\r\n• Enviar mensagens pelo VR com o teclado virtual\r\n• Contador de jogadores online\r\n• Login e mundo em cenas separadas: o mundo só carrega ao clicar em JOGAR (base para os próximos andares)\r\n• Seu personagem em pé na sala de entrada\r\n• Correções no VR: teclado virtual e desempenho do menu\r\n• Launcher do Mac corrigido\r\n\r\n0.1.20 — Voz\r\n• Chat de voz por proximidade e por grupo\r\n• Revisão dos controles: andar, correr, pular e câmera\r\n\r\nDepois\r\n• Pegar itens, inventário e equipamentos funcionando\r\n• Primeiros NPCs, diálogos e missões\r\n• Nível geral e nível de profissão\r\n• Alpha aberta, com a meta de 5 de janeiro de 2027",
+        "published_at":  "2026-12-09T02:05:24Z",
+        "html_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/tag/v0.1.18",
+        "draft":  false,
+        "prerelease":  false,
+        "assets":  [
+                       {
+                           "name":  "NeuralWorld_0.1.18.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.18/NeuralWorld_0.1.18.zip",
+                           "size":  415695212
+                       },
+                       {
+                           "name":  "NeuralWorld_0.1.18.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.18/NeuralWorld_0.1.18.zip.sha256",
+                           "size":  89
+                       },
+                       {
+                           "name":  "NeuralWorld_Linux_0.1.18.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.18/NeuralWorld_Linux_0.1.18.zip",
+                           "size":  449308231
+                       },
+                       {
+                           "name":  "NeuralWorld_Linux_0.1.18.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.18/NeuralWorld_Linux_0.1.18.zip.sha256",
+                           "size":  95
+                       },
+                       {
+                           "name":  "NeuralWorld_Mac_0.1.18.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.18/NeuralWorld_Mac_0.1.18.zip",
+                           "size":  415911525
+                       },
+                       {
+                           "name":  "NeuralWorld_Mac_0.1.18.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.18/NeuralWorld_Mac_0.1.18.zip.sha256",
+                           "size":  93
+                       }
+                   ]
+    },
+    {
+        "tag_name":  "v0.1.17",
+        "name":  "Neural World 0.1.17",
+        "body":  "Novidades da 0.1.17\r\n\r\n• Tela inicial com conta: crie seu login no servidor oficial\r\n• Criação de personagem: corpo masculino/feminino, 12 cores, altura e nome\r\n• Botão JOGAR entra direto no servidor oficial (também funciona no VR, com teclado virtual)\r\n• Menu do jogador totalmente redesenhado (personagem, equipamentos, atributos)\r\n• Mapa com zoom (roda do mouse), arrastar e \"Centralizar em mim\"\r\n• Jogadores em VR agora aparecem com corpo inteiro para os outros\r\n• Avatares de outros jogadores andam e correm animados\r\n• Correções: fundo do menu sem pixelado, janela de sair visível\r\n\r\nPara jogar online é preciso estar na rede Tailscale do servidor.",
+        "published_at":  "2026-12-05T21:26:32Z",
+        "html_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/tag/v0.1.17",
+        "draft":  false,
+        "prerelease":  false,
+        "assets":  [
+                       {
+                           "name":  "NeuralWorld_0.1.17.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.17/NeuralWorld_0.1.17.zip",
+                           "size":  415677145
+                       },
+                       {
+                           "name":  "NeuralWorld_0.1.17.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.17/NeuralWorld_0.1.17.zip.sha256",
+                           "size":  89
+                       },
+                       {
+                           "name":  "NeuralWorld_Linux_0.1.17.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.17/NeuralWorld_Linux_0.1.17.zip",
+                           "size":  449280020
+                       },
+                       {
+                           "name":  "NeuralWorld_Linux_0.1.17.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.17/NeuralWorld_Linux_0.1.17.zip.sha256",
+                           "size":  95
+                       }
+                   ]
+    },
+    {
+        "tag_name":  "v0.1.16",
+        "name":  "Neural World 0.1.16 — Online",
+        "body":  "🌐 Multiplayer online!\r\n- Servidor oficial sempre ligado: Esc → Online → \"Entrar no servidor oficial\"\r\n- Windows, Linux, VR e modo tela no mesmo mundo\r\n- Jogadores sem VR agora têm corpo animado (parado, andar, correr em 8 direções e pular)\r\n- Também dá para hospedar partida no próprio PC ou entrar por IP\r\n\r\n⚠️ Por enquanto o servidor oficial precisa do Tailscale (peça o convite no Discord).",
+        "published_at":  "2026-12-04T00:50:11Z",
+        "html_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/tag/v0.1.16",
+        "draft":  false,
+        "prerelease":  false,
+        "assets":  [
+                       {
+                           "name":  "NeuralWorld_0.1.16.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.16/NeuralWorld_0.1.16.zip",
+                           "size":  427673330
+                       },
+                       {
+                           "name":  "NeuralWorld_0.1.16.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.16/NeuralWorld_0.1.16.zip.sha256",
+                           "size":  89
+                       },
+                       {
+                           "name":  "NeuralWorld_Linux_0.1.16.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.16/NeuralWorld_Linux_0.1.16.zip",
+                           "size":  461272803
+                       },
+                       {
+                           "name":  "NeuralWorld_Linux_0.1.16.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.16/NeuralWorld_Linux_0.1.16.zip.sha256",
+                           "size":  95
+                       }
+                   ]
+    },
+    {
+        "tag_name":  "v0.1.15",
+        "name":  "Neural World 0.1.15 — Novo Menu do Jogador",
+        "body":  "✨ Novo Menu do Jogador (estilo holográfico)\r\n- Tela de Personagem com o personagem em 3D (arraste para girar), espaços de equipamento e barra de experiência\r\n- Atributos com barras de HP, MP e XP, e a seção de bônus extras\r\n- Topo com ouro, cristais e nível; rodapé com os comandos do teclado\r\n- Mapa de Aurelion com a sua posição em tempo real\r\n- Inventário com abas (Todos, Equipamentos, Consumíveis, Materiais, Outros)\r\n- Configurações: volume, dicas, sensibilidade do mouse e conforto do VR\r\n- Fundo desfocado no modo tela para o menu ficar legível\r\n\r\n⌨️ Controles do menu (modo tela)\r\n- Esc abre e fecha • ↑↓ navega • Enter confirma • Clique seleciona\r\n\r\n🥽 No VR\r\n- O menu aparece flutuando na sua frente: gesto de puxar para baixo segurando o gatilho direito, ou botão ≡ / Y\r\n\r\n🐧 Linux: baixe o NeuralWorld_Linux_0.1.15.zip ou use o launcher para Linux",
+        "published_at":  "2026-12-03T03:45:37Z",
+        "html_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/tag/v0.1.15",
+        "draft":  false,
+        "prerelease":  false,
+        "assets":  [
+                       {
+                           "name":  "NeuralWorld_0.1.15.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.15/NeuralWorld_0.1.15.zip",
+                           "size":  426673959
+                       },
+                       {
+                           "name":  "NeuralWorld_0.1.15.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.15/NeuralWorld_0.1.15.zip.sha256",
+                           "size":  89
+                       },
+                       {
+                           "name":  "NeuralWorld_Linux_0.1.15.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.15/NeuralWorld_Linux_0.1.15.zip",
+                           "size":  460086644
+                       },
+                       {
+                           "name":  "NeuralWorld_Linux_0.1.15.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.15/NeuralWorld_Linux_0.1.15.zip.sha256",
+                           "size":  95
+                       }
+                   ]
+    },
+    {
+        "tag_name":  "v0.1.14",
+        "name":  "Neural World 0.1.14 — Menus estilo SAO.",
+        "body":  "⚔️ Menus\r\n- VR (estilo SAO): segure o gatilho direito e puxe a mão para baixo, ou aperte o botão ≡ / Y do controle esquerdo. Os círculos aparecem na sua frente: Continuar, Recentralizar e Sair (com confirmação O / X). Aponte e aperte o grip para escolher.\r\n- Modo tela: Esc abre o menu com Continuar, Controles e Sair do jogo.\r\n\r\n🌅 Ciclo de dia e noite\r\n- Um dia completo dura 40 minutos: 28 min de dia e 12 min de noite.\r\n- No fim da tarde o sol fica dourado e o mundo vai escurecendo aos poucos até a noite de lua.\r\n- A hora é a mesma para todos os jogadores.\r\n- F9 adianta 1 hora (para testes).\r\n\r\n🖥️ Modo tela (sem VR)\r\n- Jogue com teclado e mouse pelo botão \"Modo tela\" do launcher.\r\n- WASD anda, Shift corre, Espaço pula, mouse olha.\r\n- Se o VR não iniciar (SteamVR fechado ou óculos desligado), o jogo abre no modo tela automaticamente.\r\n\r\n🐧 Linux\r\n- Baixe o",
+        "published_at":  "2026-12-02T03:41:08Z",
+        "html_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/tag/v0.1.14",
+        "draft":  false,
+        "prerelease":  false,
+        "assets":  [
+                       {
+                           "name":  "NeuralWorld_0.1.14.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.14/NeuralWorld_0.1.14.zip",
+                           "size":  426136068
+                       },
+                       {
+                           "name":  "NeuralWorld_0.1.14.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.14/NeuralWorld_0.1.14.zip.sha256",
+                           "size":  89
+                       },
+                       {
+                           "name":  "NeuralWorld_Linux_0.1.14.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.14/NeuralWorld_Linux_0.1.14.zip",
+                           "size":  459549075
+                       },
+                       {
+                           "name":  "NeuralWorld_Linux_0.1.14.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.14/NeuralWorld_Linux_0.1.14.zip.sha256",
+                           "size":  95
+                       }
+                   ]
+    },
+    {
+        "tag_name":  "v0.1.13",
+        "name":  "Neural World 0.1.13 — Dia e noite + Modo tela + Linux",
+        "body":  "🌅 Ciclo de dia e noite\r\n- Um dia completo dura 40 minutos: o entardecer escurece aos poucos até a noite de lua.\r\n- Todos os jogadores veem a mesma hora do dia.\r\n- F9 adianta 1 hora (para testes).\r\n\r\n🖥️ Modo tela (sem VR)\r\n- Jogue com teclado e mouse pelo botão \"Modo tela\" do launcher.\r\n- WASD anda, Shift corre, Espaço pula, mouse olha, Esc solta o mouse.\r\n- Se o VR não iniciar (SteamVR fechado ou óculos desligado), o jogo abre no modo tela automaticamente.\r\n\r\n🏘️ Valedorn\r\n- Volta das casas antigas, agora com interior e móveis.\r\n- Novas árvores, arbustos e flores pela cidade.",
+        "published_at":  "2026-11-30T04:24:25Z",
+        "html_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/tag/v0.1.13",
+        "draft":  false,
+        "prerelease":  false,
+        "assets":  [
+                       {
+                           "name":  "NeuralWorld_0.1.13.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.13/NeuralWorld_0.1.13.zip",
+                           "size":  426129096
+                       },
+                       {
+                           "name":  "NeuralWorld_0.1.13.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.13/NeuralWorld_0.1.13.zip.sha256",
+                           "size":  89
+                       },
+                       {
+                           "name":  "NeuralWorld_Linux_0.1.13.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.13/NeuralWorld_Linux_0.1.13.zip",
+                           "size":  459541546
+                       },
+                       {
+                           "name":  "NeuralWorld_Linux_0.1.13.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.13/NeuralWorld_Linux_0.1.13.zip.sha256",
+                           "size":  95
+                       }
+                   ]
+    },
+    {
+        "tag_name":  "v0.1.12",
+        "name":  "Neural World 0.1.12 — A nova Valedorn",
+        "body":  "## A nova Valedorn\r\n- Cidade reconstruída com casas no estilo medieval aconchegante (telhados palha, vermelho, azul e verde)\r\n- Dá para entrar nas casas: todas têm móveis por dentro\r\n- Nova Taverna do Amanhecer: salão com balcão e mesas, quartos no andar de cima (acesso pela escada externa)\r\n- Guilda dos Aventureiros com torre e quadro de missões\r\n- Forja do Ferreiro, Armazém e duas oficinas\r\n- Rua do Mercado com barracas e bandeirinhas coloridas\r\n- Mais árvores, arbustos floridos e flores pela cidade\r\n- Fumaça saindo das chaminés\r\n- Construções um pouco menores e com colisão (não dá mais para atravessar paredes)",
+        "published_at":  "2026-11-26T03:41:19Z",
+        "html_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/tag/v0.1.12",
+        "draft":  false,
+        "prerelease":  false,
+        "assets":  [
+                       {
+                           "name":  "NeuralWorld_0.1.12.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.12/NeuralWorld_0.1.12.zip",
+                           "size":  461306772
+                       },
+                       {
+                           "name":  "NeuralWorld_0.1.12.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.12/NeuralWorld_0.1.12.zip.sha256",
+                           "size":  89
+                       }
+                   ]
+    },
+    {
+        "tag_name":  "v0.1.11",
+        "name":  "Neural World v0.1.11 — Pulo, barracas e correções",
+        "body":  "## Neural World v0.1.11\r\n\r\n### 🛠️ Correções\r\n- O pulo voltou: botão A do controle direito (segurar = pulo mais alto).\r\n- Barracas da praça com colisão em cada peça: postes, grades, mesas e balcões seguram o jogador e os vãos abertos deixam entrar.\r\n- Barracas um pouco menores.\r\n- Barril que sumia de perto foi corrigido.\r\n- Taverna sem fresta nas paredes e com um lustre para cada luz.",
+        "published_at":  "2026-11-23T03:57:11Z",
+        "html_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/tag/v0.1.11",
+        "draft":  false,
+        "prerelease":  false,
+        "assets":  [
+                       {
+                           "name":  "NeuralWorld_0.1.11.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.11/NeuralWorld_0.1.11.zip",
+                           "size":  328521629
+                       },
+                       {
+                           "name":  "NeuralWorld_0.1.11.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.11/NeuralWorld_0.1.11.zip.sha256",
+                           "size":  89
+                       }
+                   ]
+    },
+    {
+        "tag_name":  "launcher-v1.2.3",
+        "name":  "Launcher 1.2.3",
+        "body":  "Corrige o erro \"O GitHub limitou as consultas\": agora o launcher usa um plano B e instala/atualiza o jogo normalmente.",
+        "published_at":  "2026-12-22T23:16:12Z",
+        "html_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/tag/launcher-v1.2.3",
+        "draft":  false,
+        "prerelease":  false,
+        "assets":  [
+                       {
+                           "name":  "NeuralWorldLauncher-linux-x64",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.3/NeuralWorldLauncher-linux-x64",
+                           "size":  45815995
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher-linux-x64.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.3/NeuralWorldLauncher-linux-x64.sha256",
+                           "size":  64
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher.exe",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.3/NeuralWorldLauncher.exe",
+                           "size":  46797414
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher.exe.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.3/NeuralWorldLauncher.exe.sha256",
+                           "size":  64
+                       }
+                   ]
+    },
+    {
+        "tag_name":  "launcher-v1.2.2",
+        "name":  "Eleftheria Launcher 1.2.2",
+        "body":  "Launcher renomeado para Eleftheria: novo fundo com a rosa dos ventos e o novo logo",
+        "published_at":  "2026-12-13T14:59:35Z",
+        "html_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/tag/launcher-v1.2.2",
+        "draft":  false,
+        "prerelease":  false,
+        "assets":  [
+                       {
+                           "name":  "NeuralWorldLauncher-linux-x64",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.2/NeuralWorldLauncher-linux-x64",
+                           "size":  45813110
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher-linux-x64.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.2/NeuralWorldLauncher-linux-x64.sha256",
+                           "size":  64
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher-mac-apple.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.2/NeuralWorldLauncher-mac-apple.zip",
+                           "size":  42490533
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher-mac-apple.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.2/NeuralWorldLauncher-mac-apple.zip.sha256",
+                           "size":  64
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher-mac-intel.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.2/NeuralWorldLauncher-mac-intel.zip",
+                           "size":  43966075
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher-mac-intel.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.2/NeuralWorldLauncher-mac-intel.zip.sha256",
+                           "size":  64
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher-osx-arm64",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.2/NeuralWorldLauncher-osx-arm64",
+                           "size":  38888219
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher-osx-arm64.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.2/NeuralWorldLauncher-osx-arm64.sha256",
+                           "size":  64
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher-osx-x64",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.2/NeuralWorldLauncher-osx-x64",
+                           "size":  40589197
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher-osx-x64.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.2/NeuralWorldLauncher-osx-x64.sha256",
+                           "size":  64
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher.exe",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.2/NeuralWorldLauncher.exe",
+                           "size":  46797345
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher.exe.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.2/NeuralWorldLauncher.exe.sha256",
+                           "size":  64
+                       }
+                   ]
+    },
+    {
+        "tag_name":  "launcher-v1.2.1",
+        "name":  "Launcher 1.2.1",
+        "body":  "Launcher 1.2.1\r\n• Corrige o launcher do Mac, que fechava ao abrir\r\nWindows e Linux atualizam sozinhos. No Mac, baixe o NeuralWorldLauncher-mac-intel.zip e substitua o app antigo.",
+        "published_at":  "2026-12-09T02:09:35Z",
+        "html_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/tag/launcher-v1.2.1",
+        "draft":  false,
+        "prerelease":  false,
+        "assets":  [
+                       {
+                           "name":  "NeuralWorldLauncher-linux-x64",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.1/NeuralWorldLauncher-linux-x64",
+                           "size":  45817206
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher-linux-x64.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.1/NeuralWorldLauncher-linux-x64.sha256",
+                           "size":  64
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher-mac-intel.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.1/NeuralWorldLauncher-mac-intel.zip",
+                           "size":  43973882
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher-mac-intel.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.1/NeuralWorldLauncher-mac-intel.zip.sha256",
+                           "size":  64
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher-osx-x64",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.1/NeuralWorldLauncher-osx-x64",
+                           "size":  40593293
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher-osx-x64.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.1/NeuralWorldLauncher-osx-x64.sha256",
+                           "size":  64
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher.exe",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.1/NeuralWorldLauncher.exe",
+                           "size":  46801441
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher.exe.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.1/NeuralWorldLauncher.exe.sha256",
+                           "size":  64
+                       }
+                   ]
+    },
+    {
+        "tag_name":  "launcher-v1.2.0",
+        "name":  "Launcher 1.2.0",
+        "body":  "Launcher 1.2.0\r\n• Agora também para Mac (Intel)\r\n• Registra o motivo quando o launcher fecha sozinho (launcher_erro.log)\r\n• Se a pasta do launcher não deixar gravar, usa a pasta do usuário\r\nQuem já tem o launcher recebe esta versão sozinho ao abrir.",
+        "published_at":  "2026-12-08T00:03:55Z",
+        "html_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/tag/launcher-v1.2.0",
+        "draft":  false,
+        "prerelease":  false,
+        "assets":  [
+                       {
+                           "name":  "NeuralWorldLauncher-linux-x64",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.0/NeuralWorldLauncher-linux-x64",
+                           "size":  45817206
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher-linux-x64.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.0/NeuralWorldLauncher-linux-x64.sha256",
+                           "size":  64
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher-mac-intel.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.0/NeuralWorldLauncher-mac-intel.zip",
+                           "size":  35579657
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher-mac-intel.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.0/NeuralWorldLauncher-mac-intel.zip.sha256",
+                           "size":  64
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher-osx-x64",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.0/NeuralWorldLauncher-osx-x64",
+                           "size":  40593293
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher-osx-x64.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.0/NeuralWorldLauncher-osx-x64.sha256",
+                           "size":  64
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher.exe",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.0/NeuralWorldLauncher.exe",
+                           "size":  46801441
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher.exe.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.2.0/NeuralWorldLauncher.exe.sha256",
+                           "size":  64
+                       }
+                   ]
+    },
+    {
+        "tag_name":  "launcher-v1.1.0",
+        "name":  "Launcher 1.1.0 — Agora também no Linux",
+        "body":  "🐧 O launcher agora roda no Windows e no Linux!\r\n\r\n- Linux: baixa, instala e atualiza o jogo sozinho (modo tela)\r\n- Windows: mesmo visual de sempre, agora com o botão Comunidade levando ao Discord\r\n- Escolhe sempre o pacote certo do seu sistema\r\n- Menos consultas ao GitHub (corrige o erro de limite de acesso)\r\n\r\nWindows: baixe o NeuralWorldLauncher.exe\r\nLinux: baixe o NeuralWorldLauncher-linux-x64, rode \"chmod +x NeuralWorldLauncher-linux-x64\" e abra",
+        "published_at":  "2026-12-03T02:01:51Z",
+        "html_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/tag/launcher-v1.1.0",
+        "draft":  false,
+        "prerelease":  false,
+        "assets":  [
+                       {
+                           "name":  "NeuralWorldLauncher-linux-x64",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.1.0/NeuralWorldLauncher-linux-x64",
+                           "size":  45810550
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher-linux-x64.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.1.0/NeuralWorldLauncher-linux-x64.sha256",
+                           "size":  64
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher.exe",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.1.0/NeuralWorldLauncher.exe",
+                           "size":  46793249
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher.exe.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.1.0/NeuralWorldLauncher.exe.sha256",
+                           "size":  64
+                       }
+                   ]
+    },
+    {
+        "tag_name":  "launcher-v1.0.8",
+        "name":  "Launcher 1.0.8.",
+        "body":  "",
+        "published_at":  "2026-11-23T02:54:54Z",
+        "html_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/tag/launcher-v1.0.8",
+        "draft":  false,
+        "prerelease":  false,
+        "assets":  [
+                       {
+                           "name":  "NeuralWorldLauncher.exe",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.0.8/NeuralWorldLauncher.exe",
+                           "size":  72577130
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher.exe.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.0.8/NeuralWorldLauncher.exe.sha256",
+                           "size":  64
+                       }
+                   ]
+    },
+    {
+        "tag_name":  "launcher-v1.0.7",
+        "name":  "Launcher 1.0.7",
+        "body":  "## Launcher 1.0.7\r\n- Painel de Novidades na tela inicial\r\n- O launcher agora se atualiza sozinho",
+        "published_at":  "2026-11-23T02:52:41Z",
+        "html_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/tag/launcher-v1.0.7",
+        "draft":  false,
+        "prerelease":  false,
+        "assets":  [
+                       {
+                           "name":  "NeuralWorldLauncher.exe",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.0.7/NeuralWorldLauncher.exe",
+                           "size":  72577130
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher.exe.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.0.7/NeuralWorldLauncher.exe.sha256",
+                           "size":  64
+                       }
+                   ]
+    },
+    {
+        "tag_name":  "launcher-v1.0.10",
+        "name":  "launcher-v1.0.10",
+        "body":  "\"Botão Comunidade agora leva ao Discord oficial do Neural World. Inclui também a tela de Créditos e menos consultas ao GitHub (corrige o erro de limite de acesso).\"",
+        "published_at":  "2026-11-29T17:48:16Z",
+        "html_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/tag/launcher-v1.0.10",
+        "draft":  false,
+        "prerelease":  false,
+        "assets":  [
+                       {
+                           "name":  "NeuralWorldLauncher.exe",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.0.10/NeuralWorldLauncher.exe",
+                           "size":  72585836
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher.exe.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/launcher-v1.0.10/NeuralWorldLauncher.exe.sha256",
+                           "size":  64
+                       }
+                   ]
+    },
+    {
+        "tag_name":  "laucher-v1.0.9",
+        "name":  "Launcher 1.0.9",
+        "body":  "- Novo botão \"Créditos\" (no rodapé e no menu da engrenagem)\r\n- Consulta o GitHub muito menos vezes (não trava mais com \"limite de consultas\")\r\n- Quando o GitHub não responde, usa as últimas informações salvas",
+        "published_at":  "2026-11-26T03:55:38Z",
+        "html_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/tag/laucher-v1.0.9",
+        "draft":  false,
+        "prerelease":  false,
+        "assets":  [
+                       {
+                           "name":  "NeuralWorldLauncher.exe",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/laucher-v1.0.9/NeuralWorldLauncher.exe",
+                           "size":  72584810
+                       },
+                       {
+                           "name":  "NeuralWorldLauncher.exe.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/laucher-v1.0.9/NeuralWorldLauncher.exe.sha256",
+                           "size":  64
+                       }
+                   ]
+    },
+    {
+        "tag_name":  "v0.1.10",
+        "name":  "Neural World v0.1.10 — Taverna com interior e barracas abertas",
+        "body":  "## Neural World v0.1.10\r\n\r\n### 🍺 Taverna do Amanhecer\r\n- Agora dá para entrar na taverna da praça central, direto pela porta.\r\n- Salão com balcão, prateleiras, barris, mesas, bancos, lustre e velas.\r\n- Canecas e garrafas que dá para pegar.\r\n\r\n### 🏪 Mercado\r\n- Dá para entrar nas barracas da praça e ficar atrás do balcão, como um vendedor.\r\n\r\n### ✋ Pegar objetos\r\n- O objeto só fica na mão enquanto você segura o grip. Soltou, ele cai.\r\n- Os objetos ficam presos no ponto em que a mão pegou.\r\n- Removido o inventário de teste (pistola e granada).\r\n\r\n---\r\n**Como jogar:** abra o Neural World Launcher e clique em **Atualizar**.",
+        "published_at":  "2026-11-23T02:13:04Z",
+        "html_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/tag/v0.1.10",
+        "draft":  false,
+        "prerelease":  false,
+        "assets":  [
+                       {
+                           "name":  "NeuralWorld_0.1.10.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.10/NeuralWorld_0.1.10.zip",
+                           "size":  328400615
+                       },
+                       {
+                           "name":  "NeuralWorld_0.1.10.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.10/NeuralWorld_0.1.10.zip.sha256",
+                           "size":  89
+                       }
+                   ]
+    },
+    {
+        "tag_name":  "v0.1.9",
+        "name":  "Neural World v0.1.9 — Mãos, pegar objetos e fumaça nas chaminés",
+        "body":  "## Neural World v0.1.9\r\n\r\n### ✋ Mãos e interação\r\n- O jogador agora tem mãos animadas: os dedos fecham com o gatilho e o grip.\r\n- Dá para pegar, soltar e arremessar objetos.\r\n- Dá para pegar objetos à distância (aponte e puxe).\r\n- Mesa de teste na praça de Valedorn com espada, machado, caneca, maçã e tocha.\r\n\r\n### 🏡 Mapa\r\n- A fumaça agora sai exatamente da boca das chaminés.\r\n- Casas sem chaminé não soltam mais fumaça.\r\n\r\n---\r\n**Como jogar:** abra o Neural World Launcher e clique em **Atualizar**.",
+        "published_at":  "2026-11-22T16:29:18Z",
+        "html_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/tag/v0.1.9",
+        "draft":  false,
+        "prerelease":  false,
+        "assets":  [
+                       {
+                           "name":  "NeuralWorld_0.1.9.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.9/NeuralWorld_0.1.9.zip",
+                           "size":  328333338
+                       },
+                       {
+                           "name":  "NeuralWorld_0.1.9.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.9/NeuralWorld_0.1.9.zip.sha256",
+                           "size":  88
+                       }
+                   ]
+    },
+    {
+        "tag_name":  "v0.1.8",
+        "name":  "Neural World v0.1.8 — Correção: andar e pular",
+        "body":  "## Neural World v0.1.8\r\n\r\n### 🛠️ Correções\r\n- Voltou a funcionar o movimento com o analógico esquerdo. Na v0.1.7 só o teleporte funcionava.\r\n- Voltou a funcionar o pulo (botão A do controle direito). Segurando o botão, o pulo fica mais alto.\r\n- O corpo do jogador está mais estável no início do jogo, antes do óculos ser detectado.\r\n\r\nMantém todas as novidades da v0.1.7: mapa low poly, Porto de Eldoria refeito e rios mais perto das margens.\r\n\r\n---\r\n**Como jogar:** abra o Neural World Launcher e clique em **Atualizar**.",
+        "published_at":  "2026-11-22T01:37:02Z",
+        "html_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/tag/v0.1.8",
+        "draft":  false,
+        "prerelease":  false,
+        "assets":  [
+                       {
+                           "name":  "NeuralWorld_0.1.8.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.8/NeuralWorld_0.1.8.zip",
+                           "size":  299153287
+                       },
+                       {
+                           "name":  "NeuralWorld_0.1.8.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.8/NeuralWorld_0.1.8.zip.sha256",
+                           "size":  88
+                       }
+                   ]
+    },
+    {
+        "tag_name":  "v0.1.7",
+        "name":  "Neural World v0.1.7 — Mapa low poly, novo Porto e rios ajustados",
+        "body":  "## Neural World v0.1.7\r\n\r\n### 🗺️ Mapa em estilo low poly\r\n- O chão da ilha de Aurelion agora tem visual low poly, com facetas e uma paleta de cores própria (grama, terra, rocha, pedra e neve).\r\n- A grama ficou lisa e uniforme. Acabou o efeito de \"mosaico\" que aparecia antes.\r\n- A ilha foi dividida em 6 regiões: Vale das Ruínas, Planície Central, Floresta, Porto, Campos e Montanha.\r\n\r\n### ⚓ Porto de Eldoria refeito\r\n- Cais de pedra novo, com mureta.\r\n- 3 píeres de madeira e o navio pirata atracado.\r\n- Pracinha do mercado com barracas e postes de luz.\r\n- Armazéns e casas organizados em fileiras.\r\n- O porto agora fica num platô de grama, e não mais num areal vazio.\r\n- Rua nova ligando o porto à estrada principal.\r\n\r\n### 🌊 Rios e água\r\n- O nível da água subiu: os rios ficaram mais perto das margens e não parecem mais \"afundados\" no terreno.\r\n- A areia aparece só numa faixa fina na beira",
+        "published_at":  "2026-11-21T19:08:50Z",
+        "html_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/tag/v0.1.7",
+        "draft":  false,
+        "prerelease":  false,
+        "assets":  [
+                       {
+                           "name":  "NeuralWorld_0.1.7.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.7/NeuralWorld_0.1.7.zip",
+                           "size":  299153271
+                       },
+                       {
+                           "name":  "NeuralWorld_0.1.7.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.7/NeuralWorld_0.1.7.zip.sha256",
+                           "size":  88
+                       }
+                   ]
+    },
+    {
+        "tag_name":  "v0.1.4",
+        "name":  "0.1.4",
+        "body":  "## Neural World 0.1.4 — Aurelion v5: o mapa ganhou vida\r\n\r\n### Novidades\r\n- **6 lugarejos novos** espalhados pelo mapa, ligados por trilhas:\r\n  - Aldeia do Bosque\r\n  - Aldeia da Encosta\r\n  - Vila do Moinho Leste\r\n  - Clareira dos Lenhadores (toras empilhadas e fogueira acesa)\r\n  - Vila dos Pescadores (píer na lagoa)\r\n  - Aldeia do Lago Alto\r\n- Cada lugarejo tem poço, barraca de feira, horta cercada, curral com cavalos, galinhas e outros animais, postes de luz e placa com o nome.\r\n- **Fumaça saindo das chaminés** nas aldeias e em Valedorn.\r\n- **Estradas mais vivas:** cercas nas plantações, paradas de viajantes, santuários com runa azul e placas nos cruzamentos.\r\n- **Campos Dourados:** lavouras, espantalhos, fardos de feno e cercas-vivas nas divisas dos lotes.\r\n- **Montanhas:** pinheirais fechados, rochedos e 4 postos de vigia de madeira.\r\n\r\n### Correções\r\n- Ruínas sem os degraus com sulco escuro; torres agora parecem ruínas de verdade.\r\n- Sem árvores soltas no meio das plantações.\r\n- Pontes entre margens de alturas diferentes viram rampa (não flutuam mais).\r\n- Florestas visíveis de mais longe (650 m).\r\n- Estradas com terra mais clara.\r\n\r\n### Problemas conhecidos\r\n- Faixas escuras na diagonal em algumas áreas dos campos.\r\n- Mapa mais pesado: desempenho em VR ainda em teste.",
+        "published_at":  "2026-11-21T07:47:02Z",
+        "html_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/tag/v0.1.4",
+        "draft":  false,
+        "prerelease":  false,
+        "assets":  [
+                       {
+                           "name":  "NeuralWorld_0.1.4.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.4/NeuralWorld_0.1.4.zip",
+                           "size":  287314212
+                       },
+                       {
+                           "name":  "NeuralWorld_0.1.4.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.4/NeuralWorld_0.1.4.zip.sha256",
+                           "size":  88
+                       }
+                   ]
+    },
+    {
+        "tag_name":  "v0.1.2",
+        "name":  "Neural World 0.1.2 — Aurelion, a ilha flutuante",
+        "body":  "Novo mapa: ilha flutuante com penhascos e cachoeiras, anel do andar superior, Valedorn com muralha e castelo, porto com navios, moinhos, Árvore Ancestral, Cripta Esquecida e Caverna Uivante.",
+        "published_at":  "2026-11-21T04:56:44Z",
+        "html_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/tag/v0.1.2",
+        "draft":  false,
+        "prerelease":  false,
+        "assets":  [
+                       {
+                           "name":  "NeuralWorld_0.1.2.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.2/NeuralWorld_0.1.2.zip",
+                           "size":  69794837
+                       },
+                       {
+                           "name":  "NeuralWorld_0.1.2.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.2/NeuralWorld_0.1.2.zip.sha256",
+                           "size":  88
+                       }
+                   ]
+    },
+    {
+        "tag_name":  "v0.1.1",
+        "name":  "Neural World 0.1.1 — Aurelion etapa 1",
+        "body":  "Primeira versão: mapa de Aurelion com Valedorn, florestas, campos, montanhas, ruínas e porto.",
+        "published_at":  "2026-11-21T03:56:44Z",
+        "html_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/tag/v0.1.1",
+        "draft":  false,
+        "prerelease":  false,
+        "assets":  [
+                       {
+                           "name":  "NeuralWorld_0.1.1.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.1/NeuralWorld_0.1.1.zip",
+                           "size":  66927782
+                       },
+                       {
+                           "name":  "NeuralWorld_0.1.1.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.1/NeuralWorld_0.1.1.zip.sha256",
+                           "size":  88
+                       }
+                   ]
+    }
+]

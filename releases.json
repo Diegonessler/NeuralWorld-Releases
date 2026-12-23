@@ -1,5 +1,36 @@
 [
     {
+        "tag_name":  "v0.1.21",
+        "name":  "Eleftheria 0.1.21",
+        "body":  "Eleftheria 0.1.21 — 3ª pessoa, arco e chat de voz\r\n\r\n- Câmera em 3ª pessoa: aperte V para trocar entre 1ª e 3ª pessoa\r\n- Arco em 1ª e 3ª pessoa: puxar, mirar e soltar a flecha com animação\r\n- Força do tiro: quanto mais tempo segurar, mais longe a flecha vai (barra embaixo da mira)\r\n- Mira \"+\" no centro da tela no modo tela\r\n- Em 3ª pessoa o personagem mira para cima e para baixo, e as pernas andam e correm normais com o arco\r\n- Flecha nova: haste de madeira, ponta de metal e penas\r\n- Armas na mão: espada, machado, clava, adaga e lança na posição certa, em 1ª e 3ª pessoa\r\n- Chat de voz por proximidade (só online): tecla M liga e desliga o microfone, ou Configurações → Voz\r\n\r\nBuilds: Windows e Linux.",
+        "published_at":  "2026-12-23T17:33:22Z",
+        "html_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/tag/v0.1.21",
+        "draft":  false,
+        "prerelease":  false,
+        "assets":  [
+                       {
+                           "name":  "NeuralWorld_0.1.21.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.21/NeuralWorld_0.1.21.zip",
+                           "size":  437380635
+                       },
+                       {
+                           "name":  "NeuralWorld_0.1.21.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.21/NeuralWorld_0.1.21.zip.sha256",
+                           "size":  89
+                       },
+                       {
+                           "name":  "NeuralWorld_Linux_0.1.21.zip",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.21/NeuralWorld_Linux_0.1.21.zip",
+                           "size":  470562183
+                       },
+                       {
+                           "name":  "NeuralWorld_Linux_0.1.21.zip.sha256",
+                           "browser_download_url":  "https://github.com/Diegonessler/NeuralWorld-Releases/releases/download/v0.1.21/NeuralWorld_Linux_0.1.21.zip.sha256",
+                           "size":  95
+                       }
+                   ]
+    },
+    {
         "tag_name":  "v0.1.20",
         "name":  "Eleftheria 0.1.20",
         "body":  "Eleftheria 0.1.20 — Personagens novos, classes e armaduras\r\n\r\n- Personagens novos com o Synty Sidekick (no jogador, no avatar online e no menu)\r\n- Criação de personagem em 3 passos: classe, aparência e nome\r\n- 3 classes: Guerreiro, Espadachim e Arqueiro, cada uma com sua armadura inicial\r\n- Aparência: rosto, cabelo, sobrancelhas, orelhas, barba, nariz e altura, com miniaturas\r\n- Cores: tom de pele, cor do cabelo e da barba, e esquemas de cores da roupa\r\n- Armaduras como itens: equipar e tirar pelo menu Personagem; todos veem no corpo\r\n- Conjuntos novos: cavaleiro, raposa e sombrio, além da cabeça de abóbora\r\n- Ícones das armaduras com o desenho da própria peça\r\n- F9 (adiantar o dia) agora só funciona no editor\r\n\r\nBuilds: Windows e Linux (sem Mac a partir desta versão).",
